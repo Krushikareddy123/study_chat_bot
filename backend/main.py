@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from typing import List, Optional
 from dotenv import load_dotenv
 from groq import Groq
-from backend.prompts import SYSTEM_PROMPT
+from prompts import SYSTEM_PROMPT
 from fastapi.middleware.cors import CORSMiddleware
 
 # Load environment variables
