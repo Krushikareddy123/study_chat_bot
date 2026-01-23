@@ -4,7 +4,8 @@ import { Send, Menu } from "lucide-react";
 import Chat from "./components/Chat";
 
 // API Base URL - In production this should be env var, for local prototype we use direct
-const API_URL = "https://study-chat-bot.onrender.com";
+const API_URL = "https://study-chat-bot.onrender.com/chat";
+
 
 function App() {
   const [messages, setMessages] = useState([]);
